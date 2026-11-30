@@ -1,0 +1,11 @@
+# Every file, unless a later rule overrides it
+*               @charliec404
+
+# Front-end markup and styles
+*.html          @coaltrain3268 @alwaysalpha99-hub
+css/            @coaltrain3268 @alwaysalpha99-hub
+js/             @coaltrain3268 @alwaysalpha99-hub
+
+# Anything that changes how the project is run
+.github/        @charliec404
+tests/          @coaltrain3268 
